@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handmade Arts and Crafts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+     <style>
+        .nav-bar{
+            background-color:#FA699E;
+            padding: 15px;
+            position: sticky;
+            top:0px;
+        }
+        .nav-item{
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 500;
+            color: black;
+            margin-left: 30px;
+        }
+        h3{
+            display: inline;
+            font-size: 30px;
+        }
+        
+       .pinyon-script-regular {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+       }
+       .nav-grp{
+        display: inline;
+        margin-left: 500px;
+       }
+       #home_image{
+        margin-top: 50px;
+        margin-left: 250px;
+       }
+       .dropdown-container{
+        display: inline-block;
+        position: relative;
+       }
+       .dropdown-menu{
+        display: none;
+        z-index: 10;
+        position: absolute;
+        background-color: #FFE7F0;
+        padding: 10px;
+        left:0px;
+        margin:0px;
+        width: 250px;
+       }
+        .dropdown-container:hover .dropdown-menu{
+            display: block;
+       }
+       .dropdown-item{
+        display: block;
+        text-decoration: none;
+        font-size: 25px;
+       }
+       a:hover{
+        background-color: #FF9FC7;
+       }
+       .Lart-1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 16px;
+        align-content: center;
+        height: 425px;
+        width : 320px;
+        background-color: #FFE7F0;
+        margin-top: 20px;
+        border: 1px solid #f2c4d5;
+        border-radius: 10px;
+       }
+       p{
+        font-size: 25px;
+       }
+       button{
+        padding: 5px;
+        width: 300px;
+        font-size: 20px;
+        border-radius: 20px;
+       }
+    </style>
+</head>
+<body>
+    <h1 class="pinyon-script-regular" align="center">Handmade Arts and crafts</h1>
+    <nav class="nav-bar">
+        <img src="https://img.magnific.com/premium-vector/realistic-corporate-different-type-business-logo-concept_1286368-70614.jpg?semt=ais_hybrid&w=740&q=80" alt="handmade logo" height="50" width="50" class="logo">
+        <h3 class="pinyon-script-regular">Hand made products</h3>
+        <div class="nav-grp">
+        <a href="index.html" class="nav-item">About<i class="fa-solid fa-circle-info"></i></a>
+        <div class="dropdown-container">
+        <a href="" class="nav-item dropdown">Arts and crafts<i class="fa-solid fa-caret-down"></i></a>
+                <ul class="dropdown-menu" type="none">
+                    <li><a href="" class="dropdown-item">resin art</a></li>
+                    <li><a href="lippan.html" class="dropdown-item">Lippan art</a></li>
+                    <li><a href="" class="dropdown-item">paint on shirt</a></li>
+                    <li><a href="" class="dropdown-item">Thread work</a></li>
+                    <li><a href="" class="dropdown-item">crafts with pipe cleaners</a></li>
+                </ul>
+                </div>
+        <a href="" class="nav-item">Workshops</a>
+        <a href="" class="nav-item">Gallery<i class="fa-regular fa-image"></i></a>
+        <a href="" class="nav-item">contact<i class="fa-solid fa-circle-user"></i></a>
+        </div>
+    </nav>
+    <div class="Lart-1">
+        <img src="/images/lart-1.png" alt="" height="300" width="300">
+        <p>price: Rs.100</p>
+        <button>Order Now</button>
+    </div>
+</body>
+</html>

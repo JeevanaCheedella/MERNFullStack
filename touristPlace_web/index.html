@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+
+    <style>
+    @media only screen and (min-width:900px){
+        a {
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        nav {
+            background-color: rgb(233, 210, 181);
+            height: 60px;
+            position: sticky;
+            top: 0;
+        }
+
+        .navitem {
+            display: inline;
+            padding: 20px;
+        }
+
+        .navmenu {
+            padding: 15px;
+            margin: 0;
+        }
+        .cards-container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        .card-img{
+            width: 250px;
+            height: 200px;
+        }
+        .card{
+            height: 570px;
+            width: 400px;
+            border: 1px solid lightblue;
+            padding: 20px;
+        }
+        .card-header{
+            margin-left: 50px;
+        }
+        button{
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background-color: brown;
+            margin-left: 100px;
+        }
+    }
+
+    @media only screen and (max-width:900px){
+         a {
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        nav {
+            background-color: rgb(233, 210, 181);
+            height: 200px;
+            position: sticky;
+            top: 0;
+        }
+
+        .navitem {
+            padding: 10px;
+        }
+
+        .navmenu {
+            padding: 15px;
+            margin: 0;
+        }
+        #home-img>img{
+            height: 150px;
+            width: 300px;
+        }
+         .cards-container{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+        }
+        .card-img{
+            width: 200px;
+            height: 200px;
+        }
+        .card{
+            height: 600px;
+            width: 300px;
+            border: 1px solid lightblue;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        .card-header{
+            margin-left: 50px;
+        }
+        button{
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background-color: rgb(197, 86, 86);
+            margin-left: 100px;
+        }
+    }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <ul class="navmenu" type="none">
+            <li class="navitem"><a href="#home-img">Home</a></li>
+            <li class="navitem"><a href="#tours-sec">Tours</a></li>
+            <li class="navitem"><a href="">Organizers</a></li>
+            <li class="navitem"><a href="">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div id="home-img" align="center">
+        <h1>Welcome to our website</h1>
+
+        <img src="https://ceblog.s3.amazonaws.com/wp-content/uploads/2012/05/20172622/ce-travel.jpg"
+             alt="Travel image">
+    </div>
+    <h2 id="tours-sec">Tours</h2>
+    <div class="cards-container">
+        <div class="card">
+        <div class="card-header">
+            <img  class="card-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTczfCfAj36pdgeM8_bZZSTnlQ3q_MippD3fG9EX2NMZg&s=10" alt="vizag">
+            <h3>Vizag</h3>
+        </div>
+        <div class="card-content">
+            <p>Visakhapatnam (popularly known as Vizag) is a major coastal port city and industrial hub in Andhra Pradesh, nestled between the Eastern Ghats and the Bay of Bengal. Known as "The City of Destiny" and "The Jewel of the East Coast," it is the largest and most populous city in the state, as well as the headquarters for the Indian Navy's Eastern Naval Command.</p>
+            <dl>
+                <dt>Price</dt>
+                <dd>7000</dd>
+                <dt>Date</dt>
+                <dd>17th December 2026</dd>
+                <dt>Duration</dt>
+                <dd>3 days</dd>
+            </dl>
+            <button>Book Now</button>
+        </div>
+        </div>
+                <div class="card">
+        <div class="card-header">
+            <img  class="card-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe-UKHKf4gkuUPH-2vB6UkJa5tDy6PMth_cGDOCNYApg&s=10" alt="vizag">
+            <h3>Araku</h3>
+        </div>
+        <div class="card-content">
+          <p>Araku Valley is a scenic hill station located in the Eastern Ghats of Andhra Pradesh, India, roughly 114 kilometers from Visakhapatnam. Known for its cool climate, lush forests, and organic Arabica coffee plantations, it sits at an elevation of about 900 to 1,300 meters in the Alluri Sitharama Raju district.</p>
+            <dl>
+                <dt>Price</dt>
+                <dd>5000</dd>
+                <dt>Date</dt>
+                <dd>19th December 2026</dd>
+                <dt>Duration</dt>
+                <dd>5 days</dd>
+            </dl>
+            <button>Book Now</button>
+        </div>
+        </div>
+                <div class="card">
+        <div class="card-header">
+            <img  class="card-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzVUTIMR2z6qbTpTj1UeNsIRWPESfk9fSEFw_MWoAJObfgd0z3wcHIn98&s=10" alt="vizag">
+            <h3>Kanyakumari</h3>
+        </div>
+        <div class="card-content">
+            <p>The Thiruvalluvar Statue is a 133-foot (40.6-metre) stone sculpture of the ancient Tamil poet and philosopher Thiruvalluvar, located on a small rocky island off the coast of Kanyakumari, Tamil Nadu.</p>
+            <dl>
+                <dt>Price</dt>
+                <dd>10000</dd>
+                <dt>Date</dt>
+                <dd>21th December 2026</dd>
+                <dt>Duration</dt>
+                <dd>7 days</dd>
+            </dl>
+            <button>Book Now</button>
+        </div>
+        </div>
+    </div>
+    
+</body>
+</html>
